@@ -1,0 +1,1 @@
+# Week 3 practice: Asked AI to explain the tests and fill in EventList/App TODOs. I wrote EventCard’s props/emits myself. Review caught events: CampusEvent[] → fixed to event: CampusEvent, and removed an accidental vite import. 3 EventList tests failed until I re-ran after saving. Verified: 15/15 tests, npm run check clean.
